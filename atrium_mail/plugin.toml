@@ -9,7 +9,7 @@ Shared inboxes for Atrium. Mail to inbox@<mail domain> (or inbox+sales@... for a
 conversation. The people of the box see it, take it, answer it (the customer's reply comes back into the same
 conversation), talk about it among themselves in the chatter, and close it. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "notify::send", "mail::thread", "communication::send", "email::send"]
 access_models = [

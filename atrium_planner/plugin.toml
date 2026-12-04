@@ -10,7 +10,7 @@ drop, carry assignees, a due date, a priority, labels and a checklist, and can r
 the history of what changed are the kernel's chatter. Assignment notifies, and a morning run reminds people of what is due
 or overdue. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "events::emit", "notify::send"]
 access_models = [

@@ -11,7 +11,7 @@ and are told when the time changes. The month view, the agenda and a view of who
 go in and out as .ics files. An event's comments and the history of its changes are the kernel's chatter. Written in
 Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "events::emit", "notify::send"]
 access_models = [

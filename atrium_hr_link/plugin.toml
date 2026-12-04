@@ -11,7 +11,7 @@ taken out of every shared channel, and a nightly run catches transfers. Job titl
 location and manager are copied onto each person's directory profile, and people cannot change those fields there. HR and Atrium each work without the other;
 this plugin is the only place that knows both. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["hr", "hr_leave", "atrium_chat", "atrium_people"]
 capabilities = ["events::subscribe", "plugins::call"]
 access_models = []

@@ -10,7 +10,7 @@ they report to, phone, location, skills, a short bio and a photo), and the direc
 department. The reporting lines make an org chart. Without any other plugin it works from what people enter; the optional
 HR link keeps those fields in step with the HR records. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "events::emit"]
 access_models = [

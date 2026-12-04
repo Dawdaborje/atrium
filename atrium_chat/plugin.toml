@@ -10,7 +10,7 @@ direct messages, optionally grouped in teams. A message is stored first and then
 channel; a rail shows what is unread, who is online and what is new in other channels. Messages can carry files, which
 open in the document viewer, and replies form threads. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "realtime::publish", "realtime::drop", "realtime::presence", "org::members", "events::emit", "notify::send"]
 access_models = [

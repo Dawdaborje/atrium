@@ -9,7 +9,7 @@ Meetings for Atrium. Anyone can start a meeting now or plan one for later and in
 opens the meeting room: in Aether's own video server (the default), or on the organization's Jitsi Meet server (set by an
 administrator under the bridge settings), chosen when the meeting is made. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["atrium_calendar"]
 capabilities = ["db::query", "db::mutate", "org::members", "notify::send", "bridge::call", "plugins::call", "sfu::room", "sfu::mute", "sfu::remove", "sfu::end", "sfu::lock"]
 bridges = ["jitsi"]

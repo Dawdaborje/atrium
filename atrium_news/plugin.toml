@@ -9,7 +9,7 @@ News for Atrium. Administrators choose who may write; authors keep drafts, publi
 at the top, and see how many people read it. Everyone can read, like and comment (the kernel's chatter). Posts are
 written in Markdown and grouped by category. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "notify::send"]
 access_models = [

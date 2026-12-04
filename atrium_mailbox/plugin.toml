@@ -9,7 +9,7 @@ A personal mailbox for Atrium. Each person connects their own login once (the pa
 and this plugin never sees it); then they read their folders, open, answer and write mail, mark it unread and move it to
 the trash. The mail stays on the organization's mail server (JMAP, or plain IMAP with SMTP for sending); nothing is copied here. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["bridge::call", "media::store", "media::read", "media::release"]
 bridges = ["jmap", "imap"]

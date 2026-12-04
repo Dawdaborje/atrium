@@ -10,7 +10,7 @@ rating, yes or no, number, date), open it for the organization, and read the res
 responses. A form can take names or be anonymous, can be answered once per person, and can close on a date.
 Written in Rust; filling a form uses the questionnaire widget. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members"]
 access_models = [

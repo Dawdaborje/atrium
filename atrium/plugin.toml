@@ -9,7 +9,7 @@ The entry to the Atrium workspace. Its name is the shortest of the workspace, so
 the Atrium folder: opening Atrium lands on this home page, and the modules that have a single page (chat, news, forms…)
 appear in its sidebar. The home page links to every module of the suite. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = []
 is_builtin = false

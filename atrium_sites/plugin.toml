@@ -10,7 +10,7 @@ Sites for Atrium. A site is a start page for a team, a department or everyone: s
 address. Sites have owners, editors and visitors, and can be opened for everyone in the organization to visit. Written in
 Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 optional_dependencies = ["atrium_news"]
 capabilities = ["db::query", "db::mutate", "org::members", "notify::send", "plugins::call"]

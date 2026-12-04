@@ -10,7 +10,7 @@ whole organization. Pages form a tree, are written in Markdown, link to each oth
 version (any version can be put back), and have comments and followers through the kernel's chatter. Search looks at
 titles and text of every page the person can read. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "notify::send", "history::read", "history::restore"]
 access_models = [

@@ -10,7 +10,7 @@ between meetings, how much notice is needed). Colleagues see the free times, whi
 without ever showing what fills the rest, and book one. The meeting appears in the host's calendar with the guest
 invited, either side can cancel, and both are told. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = ["atrium_calendar"]
 capabilities = ["db::query", "db::mutate", "org::members", "notify::send", "plugins::call"]
 access_models = [

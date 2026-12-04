@@ -11,7 +11,7 @@ expires, carries comments and favourites, is found by name and by the text insid
 deleted for good. An administrator sets a storage quota and switches links, content search and comments on or off. The stored files are guarded: the kernel serves one only to a person the drive says may read it, also
 for previews and text extraction. Written in Rust. See docs/design.md.
 """
-authors = [{ name = "Aether", email = "hello@aether.local" }]
+authors = [{ name = "Börje's Tech", email = "info@borjestech.com" }]
 dependencies = []
 capabilities = ["db::query", "db::mutate", "org::members", "events::emit", "notify::send", "media::protect", "media::release", "ocr::parse", "bridge::call"]
 bridges = ["collabora"]
