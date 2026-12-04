@@ -1,4 +1,4 @@
-<page route="/sites/s/{site}/links" title="Links of the site" menu="false" icon="link">
+<page route="/sites/s/{site}/links" title="Links of the site" menu="false" icon="arrow-up-right">
   <button label="Back to the site" href="/sites/s/{site}" variant="outline"/>
   <view type="list" source="site_links">
     <columns>

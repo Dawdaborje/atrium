@@ -1,4 +1,4 @@
-<page route="/planner/mine" title="My tasks" menu="false" icon="square-check">
+<page route="/planner/mine" title="My tasks" menu="false" icon="check-square">
   <view type="list" source="my_tasks" open="/planner/task/{id}">
     <columns>
       <column field="title" label="Task"/>

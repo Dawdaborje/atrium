@@ -1,4 +1,4 @@
-<page route="/forms/q/{id}" title="Question" menu="false" icon="circle-help">
+<page route="/forms/q/{id}" title="Question" menu="false" icon="life-buoy">
   <view type="form" source="get_question" function="update_question" submit="Save" success="Saved">
     <group title="Question" cols="2">
       <field name="label" label="Question" colspan="2" required="true"/>

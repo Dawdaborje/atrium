@@ -1,4 +1,4 @@
-<page route="/news/mine" title="My posts" menu="false" icon="pen">
+<page route="/news/mine" title="My posts" menu="false" icon="pencil">
   <view type="list" source="my_posts" open="/news/p/{id}" create="/news/new" create_label="Write a post">
     <columns>
       <column field="tag" label="" fieldType="badge"/>

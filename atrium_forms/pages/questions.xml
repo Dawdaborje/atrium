@@ -1,4 +1,4 @@
-<page route="/forms/f/{id}/questions" title="Questions" menu="false" icon="circle-help">
+<page route="/forms/f/{id}/questions" title="Questions" menu="false" icon="life-buoy">
   <button label="Back to the form" href="/forms/f/{id}" variant="outline"/>
   <view type="list" source="form_questions" open="/forms/q/{id}">
     <columns>

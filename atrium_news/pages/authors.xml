@@ -1,4 +1,4 @@
-<page route="/news/authors" title="Who writes the news" menu="false" icon="pen">
+<page route="/news/authors" title="Who writes the news" menu="false" icon="pencil">
   <view type="list" source="authors">
     <columns>
       <column field="name" label="Author"/>
